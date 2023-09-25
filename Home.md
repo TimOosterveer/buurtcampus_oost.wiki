@@ -2,7 +2,7 @@
 
 [Ontwerpen ✏](https://github.com/DikkeTimo/buurtcampus_oost/wiki/2.-Ontwerpen-%E2%9C%8F)
 
-[Bouwen 🛠]()
+[Bouwen 🛠](https://github.com/DikkeTimo/buurtcampus_oost/wiki/3.-Bouwen-%F0%9F%9B%A0)
 
 [Integreren 📥](https://github.com/DikkeTimo/buurtcampus_oost/wiki/4.-Integreren-%F0%9F%93%A5)
 
