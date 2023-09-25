@@ -6,4 +6,4 @@
 
 [Integreren 📥]()
 
-[Testen 🧩]()
+[Testen 🧩](https://github.com/DikkeTimo/buurtcampus_oost/wiki/5.-Testen-%F0%9F%A7%A9)
