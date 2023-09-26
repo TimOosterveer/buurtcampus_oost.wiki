@@ -3,7 +3,7 @@
 2. Wat ga ik vandaag bereiken?
 3. Verwacht ik obstakels, en kan het team me daarbij helpen?
 
-### 26/09/2023
+### 26/09
 
 Milan:<br>
 
