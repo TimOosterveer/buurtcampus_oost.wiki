@@ -4,9 +4,7 @@
 3. Verwacht ik obstakels, en kan het team me daarbij helpen?
 
 ### 26/09
-
-Milan:<br>
-
+Aanwezig:
 
 Timo:<br>
 
