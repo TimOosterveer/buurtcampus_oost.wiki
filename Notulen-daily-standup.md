@@ -8,6 +8,9 @@ Aanwezigen
 
 Timo:<br>
 
+1. Eerste standup voor ons
+2. We zijn vandaag begonnen met om ontwerpen te maken in figma, we moeten goed met elkaar bespreken over designen. Ik merkte dat ik andere componenten mooi vond, we zijn goed om een midden weg te vinden met elkaar.
+
 
 Youssra:<br>
 1. Dit was onze eerste standup
