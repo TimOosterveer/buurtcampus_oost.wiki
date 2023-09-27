@@ -10,7 +10,9 @@ Timo:<br>
 
 
 Youssra:<br>
-
+1. Dit was onze eerste standup
+2. Vandaag heb ik wat lofi schetsen gemaakt in figma en ga ik wat hifi schetsen uitwerken in de gezamelijke figma bestand
+3. Het maken van een 1 design kan mabey wat obstakels hebben.
 
 Badr:<br>
 
