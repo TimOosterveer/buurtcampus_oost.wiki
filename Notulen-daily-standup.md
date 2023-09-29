@@ -18,6 +18,9 @@ Youssra:<br>
 3. Het maken van een 1 design kan mabey wat obstakels hebben.
 
 Badr:<br>
+1. Standup I
+2. Vandaag ben ik begonnen met een desktop versie te schtsen, ik heb gebruik gemaak van de mobile versie van mijn teamgenoten, zo probeerde ik een desktop desgin van te maken. 
+3. Denk dat we goed met elkaar moeten bespreken om 1 final design te kiezen.
 
 
 Joelle:<br>
