@@ -36,6 +36,9 @@ Timo:<br>
 2. Maandag hebben we afgesproken dat alle designs af zijn.
 
 Youssra:<br>
+1. Heb mijn design afgemaakt
+2. Vandaag heb ik de header design toegevoegd aan mijn design
+3. nvt
 
 Badr:<br>
 
