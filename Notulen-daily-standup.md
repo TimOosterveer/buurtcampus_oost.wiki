@@ -29,3 +29,14 @@ Joelle:<br>
 3. Het word misschien moeilijk om met zijn allen overeen te komen over het design. Er moet samen met het team overlegd worden.
 
 ### 29/09
+Aanwezigen
+
+Timo:<br>
+1. Youssra en Milan hebben gekeken naar mijn design, ik was zelf minder tevreden over het resultaat. Ik kreeg als feedback om inspiratie op te doen en het leuker te maken dan het nu was. Ik heb het design aangepast en dit was beter en mooier vonden ze.
+2. Maandag hebben we afgesproken dat alle designs af zijn.
+
+Youssra:<br>
+
+Badr:<br>
+
+Milan:<br>
