@@ -47,4 +47,4 @@ Milan:<br>
 
 ### 02/10
 
-We zijn als team langs de buurtcampus oost geweest...
+We zijn als team langs de buurtcampus oost geweest, hier hebben wij de ontwerpen laten zien. We hebben gekeken naar de stekjes kast en hoe dit  in zijn werk gaat. Met het team hebben besloten om de ontwerpen uit te gaan werken in code en afgesproken met Mariska dat wij een update geven maandag.
