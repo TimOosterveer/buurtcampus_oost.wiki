@@ -43,3 +43,8 @@ Youssra:<br>
 Badr:<br>
 
 Milan:<br>
+
+
+### 02/10
+
+We zijn als team langs de buurtcampus oost geweest...
