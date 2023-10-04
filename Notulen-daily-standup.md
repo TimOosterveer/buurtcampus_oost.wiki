@@ -48,3 +48,12 @@ Milan:<br>
 ### 02/10
 
 We zijn als team langs de buurtcampus oost geweest, hier hebben wij de ontwerpen laten zien. We hebben gekeken naar de stekjes kast en hoe dit  in zijn werk gaat. Met het team hebben besloten om de ontwerpen uit te gaan werken in code en afgesproken met Mariska dat wij een update geven maandag.
+
+### 04/10
+
+Aanwezigen
+
+Joelle: 
+1. Gister was ik begonnen met bouwen. Alleen met het runnen kreeg ik een error. Dit lag blijkbaar aan onze routes. 
+2. Vandaag wil ik de error oplossen. 
+3. Hiervoor heb ik Tim nodig, want onze code werkt blijkbaar wel bij Tim. 
