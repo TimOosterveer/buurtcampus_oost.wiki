@@ -66,3 +66,4 @@ Joelle:
 Tim:
 1. Veel errors bij iedereen, dit hebben we gezamenlijk opgelost. 
 2. We hebben de feedback besproken en gaan wij verwerken tijdens het bouwen, anders blijven we bezig met ontwerpen.
+3. Ga verder met bouwen van de pagina.
