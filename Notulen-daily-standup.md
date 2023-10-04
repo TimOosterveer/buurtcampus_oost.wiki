@@ -62,3 +62,7 @@ Joelle:
 1. Gister was ik begonnen met bouwen. Alleen met het runnen kreeg ik een error. Dit lag blijkbaar aan onze routes. 
 2. Vandaag wil ik de error oplossen. 
 3. Hiervoor heb ik Tim nodig, want onze code werkt blijkbaar wel bij Tim. 
+
+Tim:
+1. Veel errors bij iedereen, dit hebben we gezamenlijk opgelost. 
+2. We hebben de feedback besproken en gaan wij verwerken tijdens het bouwen, anders blijven we bezig met ontwerpen.
