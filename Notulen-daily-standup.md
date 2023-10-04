@@ -53,6 +53,11 @@ We zijn als team langs de buurtcampus oost geweest, hier hebben wij de ontwerpen
 
 Aanwezigen
 
+youssra:
+1. Ik ben gisteren begonnen met het bouwen van mij pagina. Jammer genoeg kon ik door een error niet door.
+2. Vandaag wil ik dde error oplossen en alvast de basis voor de kaartjes.
+3.....
+
 Joelle: 
 1. Gister was ik begonnen met bouwen. Alleen met het runnen kreeg ik een error. Dit lag blijkbaar aan onze routes. 
 2. Vandaag wil ik de error oplossen. 
