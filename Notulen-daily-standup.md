@@ -41,6 +41,9 @@ Youssra:<br>
 3. nvt
 
 Badr:<br>
+1. ik heb mijn desktop design schets afgemaakt.
+2. ik ga nu begonnen met deze design op figma te maken.
+3. ik heb nog nooit met figma gewerkt, nooit een desgin op figma gemaakt, dat heb ik tegen mijn teamleden verteld en ze zijn ready om mij een push te geven als het niet lukt.
 
 Milan:<br>
 
@@ -53,10 +56,15 @@ We zijn als team langs de buurtcampus oost geweest, hier hebben wij de ontwerpen
 
 Aanwezigen
 
+Badr:
+1. ik heb mijn figma design af. ben een error tegen gekomen tijdens het openen van het project lokaal.
+2. vandaag wil mijn detailpagina (mobile versie) af hebben.
+3. ik denk dat ik wel problemen zal hebben tijdens het bouwen zoals (ik weet echt niet hoe ik dat ga uitleggen). Maar ja ik verwacht 100% obstakels.
+
 youssra:
 1. Ik ben gisteren begonnen met het bouwen van mij pagina. Jammer genoeg kon ik door een error niet door.
-2. Vandaag wil ik dde error oplossen en alvast de basis voor de kaartjes.
-3.....
+2. Vandaag wil ik de error oplossen en alvast de basis voor de kaartjes.
+3. ....
 
 Joelle: 
 1. Gister was ik begonnen met bouwen. Alleen met het runnen kreeg ik een error. Dit lag blijkbaar aan onze routes. 
