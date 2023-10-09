@@ -89,3 +89,8 @@ Youssra:
 1. Mijn pagina is bijna af hij is responsive.
 2. Vandaag ga ik verder met het filteren en nog wat icons plaatsen in de kaartjes.
 3. ik verwacht obstakels bij het maken van de filter als het niet lukt ga ik  mijn team omhulp vragen.
+
+Tim:
+1. We hebben besproken dat alle pagina's af zijn voor woensdag, alles is mobile first gemaakt dus alles moet dekstop.
+2. Filteren wordt nog lastig maar probeer ik werkend te krijgen. 
+3. Ik heb Joelle geholpen met het ophalen van de bepaalde data.
