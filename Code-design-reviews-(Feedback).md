@@ -13,7 +13,7 @@ Better still, it can make the product talk. At best, it is self-explanatory.
 
 Tijdens de review heb ik wat feedback gekregen die ik ga mee nemen tijdens het bouwen van het project.
 
-![IMG_1044](https://github.com/TimOosterveer/buurtcampus_oost/assets/112857270/8735f92f-d81b-4314-89a5-f1b7e32b6e11)
+<img src="https://github.com/TimOosterveer/buurtcampus_oost/assets/112857270/8735f92f-d81b-4314-89a5-f1b7e32b6e11" width="40%">
 
 
 ***
@@ -23,4 +23,6 @@ Tijdens de review heb ik wat feedback gekregen die ik ga mee nemen tijdens het b
 Ik had wat feedback gekregen van berat&robin over mijn **detailpage** design, zie je hieronder: 
 
 <img src="https://github.com/TimOosterveer/buurtcampus_oost/assets/112857932/c9c7e55a-9d4a-4aac-a958-097604bf2658" width="40%">
+
+**_- Feedback_**
 
