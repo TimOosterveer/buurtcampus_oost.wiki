@@ -84,3 +84,8 @@ Joelle:
 1. Mijn page is nu compatible voor mobile.
 2. Vandaag ga ik verder met de tablet en dektop versie.
 3. Vandaag ga ik met Tim zitten, ik kan de images niet ophalen uit de database voor de carousel slider.
+
+Youssra:
+1. Mijn pagina is bijna af hij is responsive.
+2. Vandaag ga ik verder met het filteren en nog wat icons plaatsen in de kaartjes.
+3. ik verwacht obstakels bij het maken van de filter als het niet lukt ga ik  mijn team omhulp vragen.
