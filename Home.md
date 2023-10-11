@@ -10,4 +10,5 @@
 
 ***
 
-[Code design reviews ✍️](https://github.com/DikkeTimo/buurtcampus_oost/wiki/Code-design-reviews-(feedback))
+[Code design reviews](https://github.com/DikkeTimo/buurtcampus_oost/wiki/Code-design-reviews-(feedback))
+[Notulen daily standup](https://github.com/TimOosterveer/buurtcampus_oost/wiki/Notulen-daily-standup)
