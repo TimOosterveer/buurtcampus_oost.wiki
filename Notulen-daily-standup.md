@@ -94,3 +94,11 @@ Tim:
 1. We hebben besproken dat alle pagina's af zijn voor woensdag, alles is mobile first gemaakt dus alles moet dekstop.
 2. Filteren wordt nog lastig maar probeer ik werkend te krijgen. 
 3. Ik heb Joelle geholpen met het ophalen van de bepaalde data.
+
+Badr:
+1. Mijn pagina is als het goed is af, maar ik moet wel mijn code nog beter schrijven en wat dingen aanpassen.
+2. Vandaag ga ik de slug en mijn detailpagina van alle stekjes linken using de slug met de overview page.
+3. Krijn gaat mij helpen als ik dit niet kan bereiken, want mijn team weet ook niet precies hoe dat moet.
+
+### 11/10
+
